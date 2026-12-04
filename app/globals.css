@@ -22,3 +22,86 @@
   background: #cbd5e1;
   border-radius: 10px;
 }
+
+/* ------------------------------------------------------------------
+   Landing page /dori — palette taken from the original LP file
+   (light + dark), exposed as Tailwind colors: bg-lp-*, text-lp-*, ...
+------------------------------------------------------------------- */
+@theme inline {
+  --color-lp-bg: var(--lp-bg);
+  --color-lp-soft: var(--lp-bg-soft);
+  --color-lp-surface: var(--lp-surface);
+  --color-lp-surface2: var(--lp-surface-2);
+  --color-lp-ink: var(--lp-ink);
+  --color-lp-ink2: var(--lp-ink-2);
+  --color-lp-ink3: var(--lp-ink-3);
+  --color-lp-line: var(--lp-line);
+  --color-lp-navy: var(--lp-navy);
+  --color-lp-navy2: var(--lp-navy-2);
+  --color-lp-teal: var(--lp-teal);
+  --color-lp-teal-dark: var(--lp-teal-dark);
+  --color-lp-wa: var(--lp-wa);
+  --color-lp-wa-dark: var(--lp-wa-dark);
+  --color-lp-amber: var(--lp-amber);
+  --shadow-lp: var(--lp-shadow);
+  --shadow-lp-lg: var(--lp-shadow-lg);
+}
+
+.dori-lp {
+  --lp-bg: #f2f7f9;
+  --lp-bg-soft: #e7f0f3;
+  --lp-surface: #ffffff;
+  --lp-surface-2: #eef5f7;
+  --lp-ink: #0b2233;
+  --lp-ink-2: #3d5a6b;
+  --lp-ink-3: #64808f;
+  --lp-line: #d3e1e7;
+  --lp-navy: #07293f;
+  --lp-navy-2: #0a3a5c;
+  --lp-teal: #0b7d8c;
+  --lp-teal-dark: #065e69;
+  --lp-wa: #1da851;
+  --lp-wa-dark: #14803e;
+  --lp-amber: #e8930c;
+  --lp-shadow: 0 10px 30px rgba(7, 41, 63, 0.1);
+  --lp-shadow-lg: 0 22px 50px rgba(7, 41, 63, 0.16);
+
+  color-scheme: light dark;
+  min-height: 100vh;
+  background: var(--lp-bg);
+  color: var(--lp-ink);
+  font-family: var(--font-jakarta), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  .dori-lp {
+    --lp-bg: #07161f;
+    --lp-bg-soft: #0a1f2c;
+    --lp-surface: #0d2534;
+    --lp-surface-2: #10303f;
+    --lp-ink: #eaf4f7;
+    --lp-ink-2: #b8cfd8;
+    --lp-ink-3: #87a3b0;
+    --lp-line: #1d4152;
+    --lp-navy: #04141f;
+    --lp-navy-2: #0a2f47;
+    --lp-teal: #2cb3c4;
+    --lp-teal-dark: #5cc9d6;
+    --lp-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --lp-shadow-lg: 0 22px 50px rgba(0, 0, 0, 0.45);
+  }
+}
+
+.dori-lp .lp-hero-bg {
+  background:
+    radial-gradient(720px 340px at 88% -60px, rgba(11, 125, 140, 0.22), transparent 65%),
+    radial-gradient(520px 280px at 0% 100%, rgba(232, 147, 12, 0.08), transparent 70%),
+    linear-gradient(180deg, var(--lp-bg-soft), var(--lp-bg));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dori-lp * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
