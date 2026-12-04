@@ -1,7 +1,9 @@
 "use client";
-import Image from "next/image";
 
 export default function DoriHero() {
+  const promoVideoUrl =
+    "https://res.cloudinary.com/duhw6bfck/video/upload/q_auto/f_auto/v1796344552/WhatsApp_Video_2026-12-03_at_20.33.06_eqaem0.mp4";
+
   const stats = [
     {
       index: "01",
@@ -90,13 +92,17 @@ export default function DoriHero() {
             </div>
             <div className="relative bg-slate-50 aspect-[4/3] rounded-[32px] border border-slate-200/70 overflow-hidden p-6 shadow-sm">
               {/* Inner container to create institutional/gallery framing */}
-              <div className="relative w-full h-full rounded-2xl overflow-hidden bg-white border border-slate-100 flex items-center justify-center">
-                <Image
-                  src="/assset/Fresh Dorry.png"
-                  alt="Dori Fillet Presentation"
-                  fill
-                  className="object-contain p-4 group-hover:scale-105 transition-transform duration-700"
-                  priority
+              <div className="relative w-full h-full rounded-2xl overflow-hidden bg-slate-950 border border-slate-100">
+                <video
+                  src={promoVideoUrl}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  controls
+                  preload="metadata"
+                  aria-label="Video promosi ikan dori fillet"
+                  className="w-full h-full object-contain"
                 />
               </div>
             </div>
