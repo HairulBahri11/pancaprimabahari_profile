@@ -8,7 +8,11 @@ const promoVideoUrl =
   "https://res.cloudinary.com/duhw6bfck/video/upload/q_auto/f_auto/v1796344552/WhatsApp_Video_2026-12-03_at_20.33.06_eqaem0.mp4";
 
 const glazeOptions = [
-  { glaze: 50, price: 27500, description: "±500 gram daging bersih per kg" },
+  {
+    glaze: 50,
+    price: 29000,
+    description: "Minimal 100kg. Daging bersih ±420 gram daging bersih per kg",
+  },
   { glaze: 10, price: 52500, description: "±900 gram daging bersih per kg" },
 ];
 
@@ -88,7 +92,10 @@ export default function DoriProductLanding() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-5 py-2.5 sm:px-8">
           <p>
             <strong>PT Panca Prima Bahari</strong>
-            <span className="text-sky-100"> · Dori fillet langsung dari pabrik</span>
+            <span className="text-sky-100">
+              {" "}
+              · Dori fillet langsung dari pabrik
+            </span>
           </p>
           <a
             href={`https://wa.me/${whatsappNumber}`}
@@ -124,9 +131,15 @@ export default function DoriProductLanding() {
             aria-label="Navigasi utama"
             className="hidden items-center gap-7 text-sm font-semibold text-[#547080] md:flex"
           >
-            <a className="hover:text-[#087b83]" href="#harga">Harga</a>
-            <a className="hover:text-[#087b83]" href="#keunggulan">Keunggulan</a>
-            <a className="hover:text-[#087b83]" href="#video">Video</a>
+            <a className="hover:text-[#087b83]" href="#harga">
+              Harga
+            </a>
+            <a className="hover:text-[#087b83]" href="#keunggulan">
+              Keunggulan
+            </a>
+            <a className="hover:text-[#087b83]" href="#video">
+              Video
+            </a>
           </nav>
           <a
             href={directOrderUrl}
@@ -166,13 +179,19 @@ export default function DoriProductLanding() {
                   >
                     <p className="text-xs font-bold uppercase tracking-[0.1em] text-sky-200">
                       Glaze {option.glaze}% ·{" "}
-                      {option.glaze === 50 ? "Paling ekonomis" : "Daging terbanyak"}
+                      {option.glaze === 50
+                        ? "Paling ekonomis"
+                        : "Daging terbanyak"}
                     </p>
                     <p className="mt-1 text-3xl font-black tracking-tight">
                       {formatRupiah(option.price)}
-                      <span className="ml-1 text-sm font-semibold text-sky-100">/kg</span>
+                      <span className="ml-1 text-sm font-semibold text-sky-100">
+                        /kg
+                      </span>
                     </p>
-                    <p className="mt-1 text-xs text-slate-300">{option.description}</p>
+                    <p className="mt-1 text-xs text-slate-300">
+                      {option.description}
+                    </p>
                   </div>
                 ))}
               </div>
@@ -221,7 +240,7 @@ export default function DoriProductLanding() {
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="mx-auto mb-10 max-w-2xl text-center">
               <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#0b7d83]">
-                Harga jelas, tanpa biaya siluman
+                Harga jelas dari awal
               </p>
               <h2 className="mt-3 text-3xl font-black tracking-tight text-[#092a40] sm:text-4xl">
                 Cukup dua pilihan glaze
@@ -245,13 +264,19 @@ export default function DoriProductLanding() {
                   >
                     <span className="inline-flex rounded-full bg-[#eaf3f5] px-3 py-1 text-xs font-bold text-[#0b7078]">
                       Glaze {option.glaze}% ·{" "}
-                      {option.glaze === 50 ? "Paling ekonomis" : "Daging terbanyak"}
+                      {option.glaze === 50
+                        ? "Paling ekonomis"
+                        : "Daging terbanyak"}
                     </span>
                     <p className="mt-3 text-3xl font-black tracking-tight text-[#092a40]">
                       {formatRupiah(option.price)}
-                      <span className="ml-1 text-sm font-semibold text-[#718a96]">/kg</span>
+                      <span className="ml-1 text-sm font-semibold text-[#718a96]">
+                        /kg
+                      </span>
                     </p>
-                    <p className="mt-1 text-sm text-[#617d8b]">{option.description}</p>
+                    <p className="mt-1 text-sm text-[#617d8b]">
+                      {option.description}
+                    </p>
                     <button
                       type="button"
                       onClick={() => setSelectedGlaze(option.glaze)}
@@ -315,7 +340,9 @@ export default function DoriProductLanding() {
                       inputMode="numeric"
                       value={quantity}
                       onChange={(event) => changeQuantity(event.target.value)}
-                      onBlur={() => setQuantity(String(Math.round(safeQuantity)))}
+                      onBlur={() =>
+                        setQuantity(String(Math.round(safeQuantity)))
+                      }
                       className="min-h-12 min-w-0 flex-1 rounded-xl border border-[#d5e3e8] bg-white px-4 text-base font-bold text-[#102b3b] outline-none transition focus:border-[#0b7d83] focus:ring-4 focus:ring-[#0b7d83]/10"
                     />
                     <button
@@ -337,7 +364,10 @@ export default function DoriProductLanding() {
                   </div>
                 </div>
 
-                <div aria-live="polite" className="mt-5 rounded-xl bg-[#eff6f7] p-4 sm:p-5">
+                <div
+                  aria-live="polite"
+                  className="mt-5 rounded-xl bg-[#eff6f7] p-4 sm:p-5"
+                >
                   <div className="flex justify-between gap-4 py-1.5 text-sm">
                     <span className="text-[#617d8b]">
                       Estimasi daging bersih (glaze {selectedGlaze}%)
@@ -354,7 +384,9 @@ export default function DoriProductLanding() {
                     <strong className="text-[#0b7d83]">Gratis*</strong>
                   </div>
                   <div className="mt-2 flex items-center justify-between gap-4 border-t border-dashed border-[#c8dce2] pt-3">
-                    <span className="text-sm font-bold text-[#29495a]">Estimasi total</span>
+                    <span className="text-sm font-bold text-[#29495a]">
+                      Estimasi total
+                    </span>
                     <strong className="text-xl font-black text-[#0b7d83]">
                       {formatRupiah(total)}
                     </strong>
@@ -480,7 +512,9 @@ export default function DoriProductLanding() {
       <footer className="border-t border-[#d9e6eb] bg-white">
         <div className="mx-auto flex max-w-7xl flex-col gap-5 px-5 py-8 text-sm text-[#617d8b] sm:px-8 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="font-extrabold text-[#12374b]">PT Panca Prima Bahari</p>
+            <p className="font-extrabold text-[#12374b]">
+              PT Panca Prima Bahari
+            </p>
             <p className="mt-1 max-w-xl leading-6">
               Produsen dan distributor dori fillet tangan pertama untuk
               MBG/SPPG, katering, restoran, dan reseller frozen food.

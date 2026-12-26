@@ -11,7 +11,7 @@ import DoriFloatingCta from "@/components/dori/DoriFloatingCta";
 const title =
   "Dori Fillet Termurah — Tangan Pertama dari Pabrik | Panca Prima Bahari";
 const description =
-  "Dori fillet termurah karena tangan pertama dari pabrik — PT Panca Prima Bahari. Glaze 50% Rp27.500/kg & Glaze 10% Rp52.500/kg. Gratis ongkir Jabodetabek, order via WhatsApp 0856-4880-0199.";
+  "Dori fillet termurah karena tangan pertama dari pabrik — PT Panca Prima Bahari. Glaze 50% Rp29.000/kg & Glaze 10% Rp52.500/kg. Gratis ongkir Jabodetabek, order via WhatsApp 0856-4880-0199.";
 
 export const metadata: Metadata = {
   title,

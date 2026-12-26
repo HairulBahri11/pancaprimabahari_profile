@@ -17,12 +17,12 @@ export const GLAZE_OPTIONS: {
 }[] = [
   {
     glaze: 50,
-    price: 27500,
-    tag: "Paling Ekonomis",
+    price: 29000,
+    tag: "Paling Ekonomis Harga update Januari 2027",
     title: "Dori Fillet Glaze 50%",
-    netGram: 500,
+    netGram: 420,
     description:
-      "Daging bersih ±500 gram per kemasan 1 kg. Pilihan tepat untuk volume besar dan budget ketat.",
+      "minimal 100 kg\nDaging bersih ±420 gram per kemasan 1 kg.",
     featured: false,
   },
   {
@@ -38,7 +38,7 @@ export const GLAZE_OPTIONS: {
 ];
 
 export const PRICE_BY_GLAZE: Record<Glaze, number> = {
-  50: 27500,
+  50: 29000,
   10: 52500,
 };
 
@@ -57,9 +57,16 @@ export const WA_MSG = {
 };
 
 export function formatIDR(n: number) {
-  return "Rp" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  return (
+    "Rp" +
+    Math.round(n)
+      .toString()
+      .replace(/\B(?=(\d{3})+(?!\d))/g, ".")
+  );
 }
 
 export function formatNum(n: number) {
-  return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+  return Math.round(n)
+    .toString()
+    .replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 }

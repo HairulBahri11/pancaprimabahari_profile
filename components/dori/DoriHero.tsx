@@ -50,8 +50,10 @@ export default function DoriHero() {
                     /kg
                   </span>
                 </p>
-                <p className="relative text-[12.5px] text-[#c8dde6]">
-                  Daging bersih ±{o.netGram} gram per kg
+                <p className="relative whitespace-pre-line text-[12.5px] text-[#c8dde6]">
+                  {o.glaze === 50
+                    ? `minimal 100 kg\nDaging bersih ±${o.netGram} gram per kemasan 1 kg.`
+                    : `Daging bersih ±${o.netGram} gram per kg`}
                 </p>
               </div>
             ))}

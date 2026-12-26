@@ -28,7 +28,7 @@ export default function DoriPricing() {
             Harga Pabrik
           </span>
           <h2 className="mt-3 text-[clamp(1.6rem,4.2vw,2.25rem)] font-extrabold leading-tight tracking-tight text-lp-ink">
-            Cuma 2 Pilihan. Jelas, Tanpa Biaya Siluman.
+            Cuma 2 Pilihan. Jelas dari awal.
           </h2>
           <p className="mt-3 text-[16.5px] text-lp-ink2">
             Pilih sesuai kebutuhan: harga masuk paling murah, atau daging bersih
@@ -42,9 +42,7 @@ export default function DoriPricing() {
             <article
               key={o.glaze}
               className={`relative flex flex-col gap-1.5 overflow-hidden rounded-[22px] bg-lp-surface p-6 shadow-lp sm:p-7 ${
-                o.featured
-                  ? "border-2 border-lp-teal"
-                  : "border border-lp-line"
+                o.featured ? "border-2 border-lp-teal" : "border border-lp-line"
               }`}
             >
               {o.featured && (
@@ -71,7 +69,7 @@ export default function DoriPricing() {
                   /kg
                 </span>
               </p>
-              <p className="relative flex-1 text-[14.5px] leading-relaxed text-lp-ink2">
+              <p className="relative flex-1 whitespace-pre-line text-[14.5px] leading-relaxed text-lp-ink2">
                 {o.description}
               </p>
               <a
@@ -91,6 +89,11 @@ export default function DoriPricing() {
             </article>
           ))}
         </div>
+
+        <p className="pickup-note p-4" role="note">
+          📦 <strong>Catatan pengambilan:</strong> untuk pengambilan kurang dari
+          1 ton, harga belum termasuk sterofoam <strong>Rp70.000</strong>.
+        </p>
 
         {/* Calculator + proof photos */}
         <div className="mt-5 grid gap-5 lg:grid-cols-[1.15fr_.85fr_.85fr]">
