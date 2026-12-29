@@ -9,6 +9,7 @@ export type Glaze = 50 | 10;
 export const GLAZE_OPTIONS: {
   glaze: Glaze;
   price: number;
+  inStock: boolean;
   tag: string;
   title: string;
   netGram: number;
@@ -17,7 +18,8 @@ export const GLAZE_OPTIONS: {
 }[] = [
   {
     glaze: 50,
-    price: 29000,
+    price: 32000,
+    inStock: false,
     tag: "Paling Ekonomis Harga update Januari 2027",
     title: "Dori Fillet Glaze 50%",
     netGram: 420,
@@ -28,17 +30,18 @@ export const GLAZE_OPTIONS: {
   {
     glaze: 10,
     price: 52500,
+    inStock: true,
     tag: "Daging Terbanyak",
     title: "Dori Fillet Glaze 10%",
-    netGram: 900,
+    netGram: 850,
     description:
-      "Daging bersih ±900 gram per kemasan 1 kg. Es paling tipis — paling efisien per porsi masakan.",
+      "Daging bersih ±850 gram per kemasan 1 kg. Es paling tipis — paling efisien per porsi masakan.",
     featured: true,
   },
 ];
 
 export const PRICE_BY_GLAZE: Record<Glaze, number> = {
-  50: 29000,
+  50: 32000,
   10: 52500,
 };
 

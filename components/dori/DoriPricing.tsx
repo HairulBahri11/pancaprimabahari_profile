@@ -51,15 +51,22 @@ export default function DoriPricing() {
                   className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-lp-teal/15 blur-2xl"
                 />
               )}
-              <span
-                className={`relative self-start rounded-full px-3 py-1 text-xs font-extrabold uppercase tracking-wider ${
-                  o.featured
-                    ? "bg-lp-teal text-white"
-                    : "bg-lp-surface2 text-lp-teal-dark"
-                }`}
-              >
-                {o.tag}
-              </span>
+              <div className="relative flex flex-wrap items-center gap-2">
+                <span
+                  className={`rounded-full px-3 py-1 text-xs font-extrabold uppercase tracking-wider ${
+                    o.featured
+                      ? "bg-lp-teal text-white"
+                      : "bg-lp-surface2 text-lp-teal-dark"
+                  }`}
+                >
+                  {o.tag}
+                </span>
+                {!o.inStock && (
+                  <span className="rounded-full bg-red-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wider text-red-800">
+                    Stok Habis
+                  </span>
+                )}
+              </div>
               <h3 className="relative mt-3 text-lg font-bold text-lp-ink">
                 {o.title}
               </h3>
@@ -74,7 +81,9 @@ export default function DoriPricing() {
               </p>
               <a
                 href={waLink(
-                  `Halo Panca Prima Bahari, saya mau pesan dori fillet glaze ${o.glaze}% (${formatIDR(o.price)}/kg). Mohon info stoknya.`,
+                  o.inStock
+                    ? `Halo Panca Prima Bahari, saya mau pesan dori fillet glaze ${o.glaze}% (${formatIDR(o.price)}/kg). Mohon info stoknya.`
+                    : `Halo Panca Prima Bahari, stok dori fillet glaze ${o.glaze}% sedang habis. Mohon info kapan tersedia kembali.`,
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -84,7 +93,7 @@ export default function DoriPricing() {
                   className="fa-brands fa-whatsapp text-xl"
                   aria-hidden="true"
                 />
-                Pesan Glaze {o.glaze}%
+                {o.inStock ? `Pesan Glaze ${o.glaze}%` : "Tanya Stok Kembali"}
               </a>
             </article>
           ))}

@@ -67,6 +67,7 @@ export default function DoriCalculator() {
               className="min-h-[46px] rounded-full border-[1.5px] border-lp-line bg-lp-surface2 px-4 text-[14.5px] font-extrabold text-lp-ink transition hover:border-lp-teal aria-pressed:border-lp-navy2 aria-pressed:bg-lp-navy2 aria-pressed:text-white"
             >
               Glaze {o.glaze}% · {formatIDR(o.price)}
+              {!o.inStock && " · Stok Habis"}
             </button>
           ))}
         </div>

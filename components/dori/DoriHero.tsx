@@ -55,6 +55,11 @@ export default function DoriHero() {
                     ? `minimal 100 kg\nDaging bersih ±${o.netGram} gram per kemasan 1 kg.`
                     : `Daging bersih ±${o.netGram} gram per kg`}
                 </p>
+                {!o.inStock && (
+                  <p className="relative mt-2 inline-flex rounded-full bg-red-100 px-2.5 py-1 text-[11px] font-extrabold uppercase tracking-wider text-red-800">
+                    Stok Habis
+                  </p>
+                )}
               </div>
             ))}
           </div>
